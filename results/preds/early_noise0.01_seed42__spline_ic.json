@@ -1,0 +1,24 @@
+{
+ "metrics": {
+  "rmse_in": 0.592069665970515,
+  "rmse_out": 1265.6875564576735,
+  "range": NaN,
+  "max_height": 48263.694984276546,
+  "tof": NaN,
+  "err_range": NaN,
+  "err_hmax": 48238.08372538211,
+  "err_tof": NaN,
+  "returns_to_ground": false,
+  "res_in": 51.273607962811575,
+  "res_out": 69038.8459395194,
+  "dataset": "early_noise0.01_seed42",
+  "regime": "early",
+  "noise": 0.01,
+  "model": "spline",
+  "lam": NaN,
+  "k_mode": "",
+  "use_ic": true,
+  "seed": 42,
+  "fit_time_s": 0.0
+ }
+}

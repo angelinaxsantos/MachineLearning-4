@@ -1,0 +1,17 @@
+# ambiente virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# PyCharm
+.idea/
+
+# sistema
+.DS_Store
+Thumbs.db

@@ -1,0 +1,24 @@
+{
+ "metrics": {
+  "rmse_in": 0.753941692656224,
+  "rmse_out": NaN,
+  "range": 63.62678527832031,
+  "max_height": 25.456403732299805,
+  "tof": 4.502137664238152,
+  "err_range": 0.8074057851598013,
+  "err_hmax": 0.1548551621405707,
+  "err_tof": 0.004497923195355469,
+  "returns_to_ground": true,
+  "res_in": 4.121103286743164,
+  "res_out": NaN,
+  "dataset": "dense_noise0.00_seed42",
+  "regime": "dense",
+  "noise": 0.0,
+  "model": "nn",
+  "lam": NaN,
+  "k_mode": "",
+  "use_ic": true,
+  "seed": 42,
+  "fit_time_s": 8.313907384872437
+ }
+}

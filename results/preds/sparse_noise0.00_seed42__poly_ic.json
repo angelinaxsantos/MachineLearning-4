@@ -1,0 +1,24 @@
+{
+ "metrics": {
+  "rmse_in": 0.42082274437984,
+  "rmse_out": 0.6281551530063206,
+  "range": 65.22521547298462,
+  "max_height": 25.879026049667928,
+  "tof": 4.533333199261451,
+  "err_range": 0.7910244095045016,
+  "err_hmax": 0.2677671552275527,
+  "err_tof": 0.02669761182794339,
+  "returns_to_ground": true,
+  "res_in": 2.709538041678522,
+  "res_out": 12.75081720468868,
+  "dataset": "sparse_noise0.00_seed42",
+  "regime": "sparse",
+  "noise": 0.0,
+  "model": "poly",
+  "lam": NaN,
+  "k_mode": "",
+  "use_ic": true,
+  "seed": 42,
+  "fit_time_s": 0.0
+ }
+}

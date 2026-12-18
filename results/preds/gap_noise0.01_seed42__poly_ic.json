@@ -1,0 +1,24 @@
+{
+ "metrics": {
+  "rmse_in": 0.6286243450110849,
+  "rmse_out": 0.5891286919857781,
+  "range": 65.33886395215868,
+  "max_height": 26.087578862852574,
+  "tof": 4.557187089831209,
+  "err_range": 0.9046728886785615,
+  "err_hmax": 0.4763199684121986,
+  "err_tof": 0.050551502397701675,
+  "returns_to_ground": true,
+  "res_in": 4.382891559526389,
+  "res_out": 14.462176307629795,
+  "dataset": "gap_noise0.01_seed42",
+  "regime": "gap",
+  "noise": 0.01,
+  "model": "poly",
+  "lam": NaN,
+  "k_mode": "",
+  "use_ic": true,
+  "seed": 42,
+  "fit_time_s": 0.0009999275207519531
+ }
+}
